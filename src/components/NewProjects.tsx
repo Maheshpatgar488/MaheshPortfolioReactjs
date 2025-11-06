@@ -44,7 +44,7 @@ const NewProjects: React.FC = () => {
       category: "Frontend (React)",
       description:
         "A modern grocery e-commerce platform built using React.js and Tailwind CSS. Integrated App.getform.io for form handling and smooth UI.",
-      tech: ["React.js", "Tailwind CSS", "App.getform.io"],
+      tech: ["React.js", "Tailwind CSS", "Vite", "App.getform.io"],
       image: grocifystoreimage,
       livedemo: "https://grocify-stores.vercel.app/",
     },
